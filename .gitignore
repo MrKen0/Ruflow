@@ -1,0 +1,5 @@
+node_modules/
+.claude-flow/logs/
+.claude-flow/sessions/
+.swarm/
+*.log
